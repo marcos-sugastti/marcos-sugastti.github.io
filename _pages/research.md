@@ -8,27 +8,25 @@ author_profile: true
 ## Working Papers
 
 ### Community Matters: Psychological Well-Being and Spillovers in an Asset-Building Anti-Poverty Program in Paraguay
-
+[Working paper](https://marcos-sugastti.github.io/Sugastti_JMP.pdf).
 <details>
 <summary>Abstract</summary>
 <br>
 Asset-building anti-poverty programs that follow BRAC's graduation approach generally yield positive average treatment effects on economic outcomes. However, these averages often mask substantial heterogeneity, and the psychological effects of such programs remain understudied. Leveraging a randomized controlled trial with a staggered rollout and saturation design, I examine how and for whom the Paraguayan government's graduation program works. Midline findings indicate that while the program improves key economic outcomes for most treated households, impacts vary widely across participants. I also find that the program worsens the psychological states of beneficiaries at midline, with measures of depression, locus of control, aspirations, and self-efficacy suggesting that the expectation for program participants to transform their livelihoods may induce stress. A saturation analysis reveals that this psychological decline seems to be attenuated in communities with a higher share of beneficiary households, highlighting the importance of community dynamics in supporting participants. Psychological factors may act as an important source of spillover effects, as beneficiaries in higher-saturation communities experience better economic outcomes than those in communities where fewer neighbors receive the program. The paper discusses what these findings imply for the cost-effective design and implementation of graduation programs.
 <br>
 </details>
-[Working paper](https://marcos-sugastti.github.io/Sugastti_JMP.pdf).
 
 ### The Economics of Sovereign Insurance in Low- and Middle-Income Countries (with Michael R. Carter)
-
+[Working paper](https://marcos-sugastti.github.io/Sovereign_Insurance_Working_Paper.pdf).
 <details>
 <summary>Abstract</summary>
 <br>
 The increased frequency and severity of natural disasters have spurred the creation of multilateral risk management facilities that offer sovereign parametric insurance contracts. These contracts provide governments with budgetary support for infrastructure replacement and additional social protection payments that accumulate in the wake of hurricanes and droughts. While the case for prearranged financing is compelling, there is a paucity of economic analysis concerning how much coverage a government should optimally purchase. Parametric insurance makes this question less straightforward because it will sometimes overpredict or underpredict true losses. We answer this question using a formal model of the decision to purchase parametric insurance to finance stochastic social protection needs. We assume that the government has a fixed social protection budget for responding to shocks and seeks to maximize the expected well-being of the drought-affected population. We then calibrate the model using realistic parameters drawn from a scheme designed to insure Kenya's social protection program for its drought-prone regions. The results show that optimal insurance coverage is highly sensitive to both the predictive accuracy of the parametric disaster index and the price of insurance relative to its actuarially fair level. They also indicate that, while the optimal amount of insurance is positive, it is lower than typically imagined. Our analysis further reveals a substantial willingness to pay for reductions in basis risk, providing an economic rationale for investing in insurance quality. Finally, we show that worsening environmental risk does not necessarily increase optimal insurance demand, as the government's optimal response depends on how the distribution of social protection need changes and whether its budget adjusts accordingly. Our analysis underscores the need to improve the predictive accuracy of parametric insurance and to stress-test it using rigorous public finance models.
 <br>
 </details>
-[Working paper](https://marcos-sugastti.github.io/Sovereign_Insurance_Working_Paper.pdf).
 
 ### The Impact of Natural Disasters on Risk Preferences, Subjective Beliefs, and Related Behavior: Evidence from Typhoon Ketsana (with Sean F. Kiely)
-
+[Working paper](https://marcos-sugastti.github.io/Risk_Preferences_Working_Paper.pdf).
 <details>
 <summary>Abstract</summary>
 <br>
@@ -36,7 +34,6 @@ We study how individuals' risk preferences, subjective expectations about future
 to the literature that empirically documents how negative shocks may alter risk preferences and helps illuminate the way climate-related hazards can induce lasting changes in individuals' attitudes and some aspects of their economic behavior.
 <br>
 </details>
-[Working paper](https://marcos-sugastti.github.io/Risk_Preferences_Working_Paper.pdf).
 
 ### Asset Protection and Disaster Risk Financing to Improve Shock-Responsive Social Protection in Latin America and the Caribbean (with Michael R. Carter)
 
