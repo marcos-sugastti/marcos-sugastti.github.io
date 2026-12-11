@@ -5,9 +5,9 @@ permalink: /research/
 author_profile: true
 ---
 
-## Working Papers
+# Working Papers
 
-### Community Matters: Psychological Well-Being and Spillovers in an Asset-Building Anti-Poverty Program in Paraguay
+## Community Matters: Psychological Well-Being and Spillovers in an Asset-Building Anti-Poverty Program in Paraguay
 [Working paper](https://marcos-sugastti.github.io/Sugastti_JMP.pdf).
 <details>
 <summary>Abstract</summary>
@@ -16,7 +16,7 @@ Asset-building anti-poverty programs that follow BRAC's graduation approach gene
 <br>
 </details>
 
-### The Economics of Sovereign Insurance in Low- and Middle-Income Countries (with Michael R. Carter)
+## The Economics of Sovereign Insurance in Low- and Middle-Income Countries (with Michael R. Carter)
 [Working paper](https://marcos-sugastti.github.io/Sovereign_Insurance_Working_Paper.pdf).
 <details>
 <summary>Abstract</summary>
@@ -25,7 +25,7 @@ The increased frequency and severity of natural disasters have spurred the creat
 <br>
 </details>
 
-### The Impact of Natural Disasters on Risk Preferences, Subjective Beliefs, and Related Behavior: Evidence from Typhoon Ketsana (with Sean F. Kiely)
+## The Impact of Natural Disasters on Risk Preferences, Subjective Beliefs, and Related Behavior: Evidence from Typhoon Ketsana (with Sean F. Kiely)
 [Working paper](https://marcos-sugastti.github.io/Risk_Preferences_Working_Paper.pdf).
 <details>
 <summary>Abstract</summary>
@@ -35,7 +35,7 @@ to the literature that empirically documents how negative shocks may alter risk 
 <br>
 </details>
 
-### Asset Protection and Disaster Risk Financing to Improve Shock-Responsive Social Protection in Latin America and the Caribbean (with Michael R. Carter)
+## Asset Protection and Disaster Risk Financing to Improve Shock-Responsive Social Protection in Latin America and the Caribbean (with Michael R. Carter)
 
 <details>
 <summary>Abstract</summary>
@@ -45,7 +45,7 @@ In Latin America and the Caribbean (LAC), the poorest and most vulnerable househ
 <i>Working paper available upon request.</i>
 </details>
 
-## Works in Progress
+# Works in Progress
 
 Impact Evaluation of Take-Up of an Insurance-Based Financial Package for Drought Risk Mitigation among Pastoral Households (with Karlijn Morsink, Nathaniel Jensen, Kelvin Shikuku, Tagel Gebrehiwot,  Hyuk Harry Son, and Anouk van Veldhoven) ([ongoing RCT](https://www.socialscienceregistry.org/trials/18945))
 
@@ -55,7 +55,7 @@ Improving the Value of Early Warning Weather Forecasts to Pastoralists in the Ho
 
 Weather Risk, Index Insurance, and Psychological Well-Being
 
-## Other Reports
+# Other Reports
 
 ["Weather and climate information for pastoralists: Opportunities and pathways"](https://cgspace.cgiar.org/items/b14ecf5a-717b-4f5c-a2b8-c2505ce782d5) (with Claire Bedelian, Nelly Bosibori Nyamweya, Robert Muiruri, and Lilian Kirwa). Jameel Observatory Policy Brief.
 
@@ -63,7 +63,7 @@ Weather Risk, Index Insurance, and Psychological Well-Being
 
 ["Evaluating the Case for National Disaster Risk Insurance"](https://basis.ucdavis.edu/sites/g/files/dgvnsk466/files/2021-10/MRR%20Evidence%20Insight%202021-08%20-%20Evaluating%20Disaster%20Risk%20Insurance%20FINAL.pdf) (with Michael R. Carter, Francesco Fava, and Nathaniel Jensen). MRR Innovation Lab Evidence Insight.
 
-## Blog Coverage
+# Blog Coverage
 
 ["How Earth Observations Can Help Governments Protect Vulnerable Families from Disaster Risk."](https://basis.ucdavis.edu/news/how-earth-observations-can-help-governments-protect-vulnerable-families-disaster-risk) BASIS Feed the Future Innovation Lab for Markets, Risk and Resilience at UC Davis. 
 
