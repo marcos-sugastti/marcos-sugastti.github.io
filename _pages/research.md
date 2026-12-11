@@ -25,7 +25,7 @@ The increased frequency and severity of natural disasters have spurred the creat
 <br>
 </details>
 
-### The Impact of Natural Disasters on Risk Preferences, Subjective Beliefs, and Related Behavior: Evidence from Typhoon Ketsana (with Sean F. Kiely)
+### The Impact of Natural Disasters on Risk Preferences, Subjective Expectations, and Related Behavior: Evidence from Typhoon Ketsana (with Sean F. Kiely)
 
 <details>
 <summary>Abstract | <a href="https://marcos-sugastti.github.io/Risk_Preferences_Working_Paper.pdf">Working paper</a></summary> 
